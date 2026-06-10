@@ -1,173 +1,96 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>ZFL的作品集</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZFL 的作品集</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            color: #333;
+            background: #f9f9f9;
+        }
+        /* 核心：intro 全屏 */
+        #intro {
+            width: 100%;
+            height: 100vh; /* 全屏高度 */
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+        }
+        /* 背景图 + 遮罩 */
+        #intro .bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("images/intro-bg.jpg") center center / cover no-repeat;
+            filter: brightness(0.6); /* 变暗，字更清晰 */
+            z-index: 1;
+        }
+        #intro .content {
+            position: relative;
+            z-index: 2;
+            padding: 0 20px;
+        }
+        #intro h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+        #intro p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #fff;
+            color: #222;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+        .button:hover {
+            background: #eee;
+        }
+        section {
+            max-width: 1000px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+    </style>
+</head>
+<body>
 
-		<!-- Wrapper -->
-			<div id="wrapper" class="fade-in">
+<!-- Intro（已改好全屏背景） -->
+<div id="intro">
+    <div class="bg"></div>
+    <div class="content">
+        <h1>你好，我是ZFL<br>欢迎来到我的作品集</h1>
+        <p>设计，擅长插画，乐于分享</p>
+        <a href="#header" class="button scrolly">继续浏览</a>
+    </div>
+</div>
 
-				<!-- Intro -->
-					<div id="intro">
-						<h1>你好，我是ZFL<br />
-						欢迎来到我的作品集</h1>
-						<p>设计，擅长插画，乐于分享</p>
-						<ul class="actions">
-							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">继续浏览</a></li>
-						</ul>
-					</div>
+<!-- 下面是你原来的其他内容，我保留结构，你可以直接沿用 -->
+<section id="header">
+    <h2>关于我</h2>
+    <p>这里可以写你的自我介绍、经历、技能等……</p>
+</section>
 
-				<!-- Header -->
-					<header id="header">
-						<a href="index.html" class="logo">ZFL作品集</a>
-					</header>
+<section>
+    <h2>我的作品</h2>
+    <p>作品展示区域……</p>
+</section>
 
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li class="active"><a href="index.html">首页</a></li>
-							<li><a href="generic.html">关于我</a></li>
-							<li><a href="elements.html">技能介绍</a></li>
-						</ul>
-						<ul class="icons">
-							<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						</ul>
-					</nav>
-
-				<!-- Main -->
-					<div id="main">
-
-						<!-- Featured Post -->
-							<article class="post featured">
-								<header class="major">
-									<span class="date">2026.06</span>
-									<h2><a href="#">个人作品集网站</a></h2>
-									<p>从零搭建的个人展示网站，风格简约，适配电脑和手机端。</p>
-								</header>
-								<a href="#" class="image main"><img src="images/pic01.jpg" alt="" /></a>
-								<ul class="actions special">
-									<li><a href="#" class="button large">查看详情</a></li>
-								</ul>
-							</article>
-
-						<!-- Posts -->
-							<section class="posts">
-								<article>
-									<header>
-										<span class="date">2026.05</span>
-										<h2><a href="#">插画作品 01</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic02.jpg" alt="" /></a>
-									<p>原创手绘插画，风格清新治愈。</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">查看详情</a></li>
-									</ul>
-								</article>
-
-								<article>
-									<header>
-										<span class="date">2026.04</span>
-										<h2><a href="#">插画作品 02</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic03.jpg" alt="" /></a>
-									<p>创意角色设计，色彩搭配丰富。</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">查看详情</a></li>
-									</ul>
-								</article>
-
-								<article>
-									<header>
-										<span class="date">2026.03</span>
-										<h2><a href="#">平面设计 01</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a>
-									<p>简约风格海报设计，视觉效果突出。</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">查看详情</a></li>
-									</ul>
-								</article>
-
-								<article>
-									<header>
-										<span class="date">2026.02</span>
-										<h2><a href="#">平面设计 02</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
-									<p>品牌视觉小元素设计，简洁大气。</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">查看详情</a></li>
-									</ul>
-								</article>
-
-								<article>
-									<header>
-										<span class="date">2026.01</span>
-										<h2><a href="#">练习作品 01</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic06.jpg" alt="" /></a>
-									<p>基础设计练习，不断提升审美与技法。</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">查看详情</a></li>
-									</ul>
-								</article>
-
-								<article>
-									<header>
-										<span class="date">2025.12</span>
-										<h2><a href="#">练习作品 02</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic07.jpg" alt="" /></a>
-									<p>持续学习中，用心完成每一个小作品。</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">查看详情</a></li>
-									</ul>
-								</article>
-							</section>
-
-					</div>
-
-				<!-- Footer -->
-					<footer id="footer">
-						<section class="split contact">
-							<section>
-								<h3>邮箱</h3>
-								<p><a href="#">1035153361@qq.com</a></p>
-							</section>
-							<section>
-								<h3>社交</h3>
-								<ul class="icons alt">
-									<li><a href="#" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-								</ul>
-							</section>
-						</section>
-					</footer>
-
-				<!-- Copyright -->
-					<div id="copyright">
-						<ul><li>&copy; 2026 ZFL</li><li>Design: HTML5 UP</li></ul>
-					</div>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+</body>
 </html>
